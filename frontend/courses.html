@@ -1,0 +1,48 @@
+<!-- frontend/courses.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Available Courses</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Available Courses</h1>
+            <div>
+                <span id="studentName"></span>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </header>
+
+        <section>
+            <h2>Courses</h2>
+            <table id="coursesTable">
+                <thead>
+                    <tr>
+                        <th>Code</th>
+                        <th>Title</th>
+                        <th>Credits</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="coursesBody"></tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>My Enrollments</h2>
+            <ul id="enrollmentsList"></ul>
+        </section>
+
+        <p id="coursesError" class="error"></p>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="courses.js"></script>
+</body>
+
+</html>
